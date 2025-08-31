@@ -13,7 +13,7 @@ function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <div className='overflow-hidden'>
+    <div className='overflow-hidden max-w-[1440px] mx-auto'>
       <Banner />
       <PurposeSection />
       <CGTimeline />

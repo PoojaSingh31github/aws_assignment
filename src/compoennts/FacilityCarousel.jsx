@@ -89,7 +89,7 @@ const FacilityCarousel = () => {
   };
 
   return (
-    <div className="w-full bg-white mb-30 mt-20 relative">
+    <div className="w-full bg-white mb-[120px] relative">
       {/* Title */}
       <div className="mb-8 px-4 md:px-30">
         <h2 className="text-[32px] md:text-[48px] font-bold text-[#4C4F54]">

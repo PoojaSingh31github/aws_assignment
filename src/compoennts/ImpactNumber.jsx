@@ -37,7 +37,7 @@ export default function ImpactNumbers() {
   return (
     <div
     ref={ref}
-      className="w-screen h-screen flex items-center justify-center px-4 md:px-10 my-[100px]"
+      className="flex items-center justify-center px-4 md:px-10 my-[100px]"
       style={{
         backgroundImage: `url("${bgImageUrl}")`,
         backgroundSize: "cover",
@@ -45,9 +45,9 @@ export default function ImpactNumbers() {
         backgroundPosition: "center",
       }}
     >
-      <div className="w-full h-full md:m-4 pt-20 md:p-8 flex flex-col md:flex-row py-[100px]">
+      <div className="w-full h-full md:m-4 pt-20 md:p-8 lg:py-0 lg:px-[100px] flex flex-col md:flex-row">
         <div className="w-full md:w-1/3 flex flex-col justify-center ">
-          <motion.div style={{ y }} className="font-helvetica h-full">
+          <motion.div style={{ y: isLaptop ? y : "0%" }} className="font-helvetica h-full sticky">
             <div
               className="text-[60px] md:text-[92px] font-bold leading-none tracking-normal align-middle"
               style={{
